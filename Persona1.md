@@ -3,7 +3,7 @@
 
 **Occupation:** manager of Food Services
 
-**Location:** Tempe, Arizona
+**Location:** Phoenix, Arizona
 
 > "I need to provide healthy food offerings to our hospital clients"
 
