@@ -1,6 +1,6 @@
-## Design: 
+[Follow the U.S. Digital Services Playbook](https://playbook.cio.gov/)
 
-U.S. Digital Services Playbook
+## Design
 
 1. assigned one leader and gave that person authority and responsibility and held that person accountable for the quality of the prototype submitted
 1. assembled a multidisciplinary and collaborative team that includes at a minimum three of the labor categories limited to the Design Pool Labor categories to design the prototype as quoted in Attachment C. The quoter’s proposed mix of labor categories and level of effort for its working prototype, as reflected in Attachment C, shall be evaluated to assess the quoter’s understanding and capability to supply agile delivery services.
