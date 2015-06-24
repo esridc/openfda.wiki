@@ -5,6 +5,8 @@
  - tokenizes long strings such as "Massachusetts, Connecticut, Maine, New Hampshire and Vermont" 
 - [Recalls mentioning “lettuce”](https://api.fda.gov/food/enforcement.json?search=reason_for_recall:%22lettuce%22)
 
+![localhost_9000_chart_html](https://cloud.githubusercontent.com/assets/1218/8328961/802ff1a6-1a43-11e5-999e-0a6aa9e466ed.png)
+
 
 ## Example
 
