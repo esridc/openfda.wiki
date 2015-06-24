@@ -6,3 +6,7 @@
 ## Research
 - [API Explorations](API)
 - [Research Documents](Research)
+
+Please note the following: 
+> This data should not be used as a method to collect data to issue alerts to the public, nor should it be used to track the lifecycle of a recall. 
+([https://open.fda.gov/food/enforcement/reference/](https://open.fda.gov/food/enforcement/reference/))
