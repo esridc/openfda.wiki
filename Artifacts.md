@@ -8,3 +8,5 @@
 ![status screen june 25](https://cloud.githubusercontent.com/assets/13022624/8363017/5a672f5e-1b4a-11e5-9358-0fbd0a1c500e.PNG)
 
 ![image](https://cloud.githubusercontent.com/assets/13022624/8387876/4118cb62-1c2a-11e5-9961-5cca1c6e46ae.png)
+
+![image](https://cloud.githubusercontent.com/assets/13022624/8420103/66694b84-1e8d-11e5-9baa-634f77bfbca2.png)
