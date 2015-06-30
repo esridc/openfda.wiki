@@ -1,4 +1,4 @@
-# Work Artifacts
+# Work Artifacts - daily snip of the Huboard screens showing progress and process:
 
 ![esridc_openfda_huboard](https://cloud.githubusercontent.com/assets/1218/8318570/befa3358-19d3-11e5-86e2-8f08d5a102af.png)
 
@@ -10,3 +10,5 @@
 ![image](https://cloud.githubusercontent.com/assets/13022624/8387876/4118cb62-1c2a-11e5-9961-5cca1c6e46ae.png)
 
 ![image](https://cloud.githubusercontent.com/assets/13022624/8420103/66694b84-1e8d-11e5-9baa-634f77bfbca2.png)
+
+![image](https://cloud.githubusercontent.com/assets/13022624/8440959/8a5ba62a-1f43-11e5-8c05-cb03a6d76fd4.png)
